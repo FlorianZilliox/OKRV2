@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Goals Pulse",
+  "version": "0.7.4",
+  "description": "Dashboard d'impact des goals Atlassian, lecture et écriture (valeur, statut) via la session du navigateur. Aucun token, aucune donnée envoyée ailleurs.",
+  "permissions": ["storage", "scripting", "tabs"],
+  "host_permissions": ["https://home.atlassian.com/*", "https://e-tf1.atlassian.net/*"],
+  "action": {
+    "default_title": "Ouvrir Goals Pulse"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
